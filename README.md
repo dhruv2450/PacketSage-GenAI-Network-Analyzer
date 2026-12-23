@@ -134,12 +134,4 @@ packetsage/
 pytest -q
 ```
 
-## Resume-ready description (only after you have run and validated it)
 
-**PacketSage | GenAI-Powered Network Traffic & PCAP Analyzer**
-- Built a Streamlit-based network traffic analysis platform that parses Wireshark PCAP/PCAPNG captures using Scapy and extracts protocol, flow, DNS, HTTP, and traffic-volume metadata.
-- Implemented explainable heuristics for potential port scans, high SYN activity, anomalous DNS patterns, and cleartext HTTP, with evidence-backed severity labels.
-- Integrated Groq LLM to generate incident summaries and prioritized triage recommendations from metadata while avoiding raw packet-payload transmission.
-- Added interactive traffic dashboards and CSV/JSON/Markdown exports with configurable IP anonymization.
-
-**Do not claim production-grade IDS, real-time monitoring, or confirmed attack detection.**
