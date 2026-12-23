@@ -1,0 +1,7 @@
+streamlit>=1.37
+scapy>=2.5.0
+pandas>=2.2
+plotly>=5.23
+python-dotenv>=1.0
+requests>=2.32
+pytest>=8.0
